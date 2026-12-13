@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://neon-ricochet-game.pages.dev/sitemap.xml
